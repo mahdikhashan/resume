@@ -133,6 +133,19 @@
     \end{itemize}
 }
 
+\newcommand{\WorkExperienceSplit}[4]{
+    \noindent
+    \begin{tabular*}{\textwidth}{@{}l @{\extracolsep{\fill}} r}
+        \textbf{#1} & \textit{#3} \\
+        #2 & \\
+    \end{tabular*}
+    
+    \ifblank{#4}{}{
+    \begin{itemize}[noitemsep, topsep=0pt, leftmargin=1em]
+        #4
+    \end{itemize}}
+}
+
 \newcommand{\Certification}[3]{
     \noindent
     \textbf{#1} $|$ {#2}\hfill \textit{#3}\\
