@@ -28,15 +28,12 @@
 
 \begin{document}
 
-\Header
-    {Mahdi Khashan} % name
-    {Vienna, Austria} % city, province
-    {+43-681-10143864} % phone number
-    {mahdikhashan1@gmail.com} % email
-    {mahdikhashan} % https://linkedin.com/in/_______
-    {mahdikhashan} % https://github.com/_______
-    [https://scholar.google.com/citations?user=S-o2iz8AAAAJ&hl=en] % Google Scholar link, shown on its own line below
-    [mahdi.khashan@student.tuwien.ac.at] % second email
+\begin{flushleft}
+    {\LARGE\bfseries Mahdi Khashan}\\[3pt]
+    \normalsize mahdikhashan1@gmail.com \CustomBullet Vienna, Austria\\[2pt]
+    \normalsize \faLinkedin\ \href{https://linkedin.com/in/mahdikhashan}{linkedin.com/in/mahdikhashan}
+\end{flushleft}
+\vspace{-6pt}
 
 %-------------------------------------------------------------------------------
 %                Education
@@ -79,29 +76,6 @@
 
 \vspace{-6pt}
 %-------------------------------------------------------------------------------
-%                Selected Publications
-%-------------------------------------------------------------------------------
-
-\section{Selected Publications}
-
-\begin{tabular}{@{}p{0.6in} p{\dimexpr\textwidth-0.6in\relax}}
-    \textbf{[2026]} & Mahdi Khashan. \href{https://zenodo.org/records/24212600}{Who Should Look at This Image? Small Language Agents Choosing the Tools of Inspection Drones}. \textit{Preprint}. Zenodo.
-\end{tabular}
-
-\vspace{-6pt}
-%-------------------------------------------------------------------------------
-%                Research Interests
-%-------------------------------------------------------------------------------
-
-\section{Research Interests}
-
-\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1em]
-    \item \textbf{Efficient Deep Learning:} Inference optimization, hardware acceleration (custom kernel and GPU development), and model optimization methods (quantization, pruning, knowledge distillation).
-    \item \textbf{Distributed AI Systems:} MLOps, cloud computing, Kubernetes, and orchestration and scheduling.
-\end{itemize}
-
-\vspace{-6pt}
-%-------------------------------------------------------------------------------
 %                Work Experience
 %-------------------------------------------------------------------------------
 
@@ -137,93 +111,28 @@
     {\href{https://webpack.js.org/}{Webpack}} % company name
     {May 2024 --- July 2024} % beginning and end of employment
     {Remote} % city, country of employment
-    {
-        % TODO: link to verification letter
-        \item Moved \code{webpack-dev-server} e2e tests from Puppeteer to Playwright.
-        \item Replaced \code{default-gateway} to fix failing tests.
-        \item Received a \$1,350 USD stipend for the mentorship program.
-    }
+    {}
 
 \WorkExperience
     {Frontend Developer} % job title
     {Johannes Kepler University --- LIFT\_C Lab} % company name
     {April 2024 --- June 2024} % beginning and end of employment
     {Linz, Austria} % city, country of employment
-    {
-        \item Worked on frontend and developed accessibility features for the Boudicca Events website, including a11y tests, skip links, focus handling, WCAG 2.1 manual testing and modal event details.
-        \item Wrote multiple event collectors for new sources, including 0xa, Metal Corner and Female Coder.
-    }
+    {}
 
 \WorkExperience
     {Frontend Developer} % job title
     {\href{https://www.yoello.com/}{Yoello}} % company name
     {August 2022 --- September 2023} % beginning and end of employment
     {Remote} % city, country of employment
-    {
-        \item Worked on a back-office dashboard with TypeScript and React and wrote end-to-end tests with Cypress.
-    }
+    {}
 
 \WorkExperience
     {Frontend Developer} % job title
     {\href{https://pyango.agency/}{Pyango GmbH}} % company name
     {January 2021 --- August 2022} % beginning and end of employment
     {Remote} % city, country of employment
-    {
-        \item Developed dynamic dashboards and a landing page for a headless e-commerce solution with Vue 2, GraphQL, and Nuxt 2, backed by robust unit tests with Jest and Vue Test Utils.
-    }
-\vspace{-6pt}
-%-------------------------------------------------------------------------------
-%                Projects
-%-------------------------------------------------------------------------------
-
-\section{Projects}
-
-\ProjectEntry
-    {\href{https://github.com/mahdikhashan/edge-ai-smol-vlm-256-optimization}{SmolVLM-256M Edge Inference Optimization}}
-    {2026}
-    {
-        \item Cut VLM call latency from 1,355 ms to 221 ms (6.1$\times$) against the baseline model on an NVIDIA T4.
-        \item Combined fewer image tiles, GPU preprocessing, a TensorRT SigLIP encoder and CUDA-graph decoding, without custom kernels.
-    }
-
-\ProjectEntry
-    {\href{https://github.com/mahdikhashan/jku-kv-cloud-computing}{GitOps MLOps Platform for Kubeflow on Kubernetes}}
-    {2024 --- 2026}
-    {
-        \item Deployed Kubeflow and MLflow Helm charts on a DigitalOcean Kubernetes cluster with ArgoCD.
-        \item Added Prometheus and Grafana monitoring, patched a community MLflow chart, and moved database and object storage to managed cloud services.
-    }
-
-\ProjectEntry
-    {\href{https://github.com/mahdikhashan/jku-ai-practical-project}{Sliding Window Attention GPU Kernels}}
-    {2025 --- 2026}
-    {
-        \item Triton and FlexAttention kernels for sliding window attention, benchmarked on an NVIDIA A10 for sequences up to 16K tokens.
-        \item Tiled Triton kernel up to $1.8\times$ faster than FlexAttention at small windows; fused kernels up to $30\times$ faster than strided PyTorch.
-    }
-
-\ProjectEntry
-    {\href{https://github.com/mahdikhashan/jku-deep-reinforcement-learning-doom-env}{Doom Deep Reinforcement Learning Agent}}
-    {2025}
-    {
-        \item Dueling DQN agent with a ResNet-18 encoder trained in ViZDoom.
-        \item Custom reward shaping and easy and hard bot opponents.
-    }
-
-\ProjectEntry
-    {\href{https://github.com/mahdikhashan/azure-batch-processing-pipeline}{Azure Batch Processing Pipeline}}
-    {2024 --- 2025}
-    {
-        \item AI/ML dataset processing pipeline orchestrated with Azure Data Factory, running Python jobs on an Azure Batch pool over Blob Storage.
-    }
-
-\ProjectEntry
-    {\href{https://github.com/mahdikhashan/chip-8-go}{CHIP-8 Emulator in Go}}
-    {2025 --- 2026}
-    {
-        \item SDL2 rendering and keypad input, running classic ROMs such as Pong and Tetris.
-    }
-
+    {}
 \vspace{-6pt}
 %-------------------------------------------------------------------------------
 %                Certifications
@@ -245,11 +154,7 @@
 
 \vspace{5pt}
 
-\SkillList{
-    \SkillItem{Languages}{: Python (2018 - now), Go (2025 - now), TypeScript (2022 - 2024)}
-    \SkillItem{Platforms}{: Linux (2018 - now), Kubernetes (2024 - now), Docker (2021 - now), Azure (2024 - now), Azure DevOps (2026 - now)}
-    \SkillItem{AI/ML}{: PyTorch (2023 - now), Triton (2025 - now), MLflow (2024 - now)}
-}
+Python, PyTorch, Kubernetes, Azure
 
 
 \end{document}

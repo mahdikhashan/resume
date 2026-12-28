@@ -106,9 +106,10 @@
         #2 & #4 \\
     \end{tabular*}
     
+    \ifblank{#5}{}{
     \begin{itemize}[noitemsep, topsep=0pt, leftmargin=1em]
         #5
-    \end{itemize}
+    \end{itemize}}
 }
 
 \newcommand{\Project}[2]{
