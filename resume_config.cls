@@ -99,16 +99,15 @@
     \vspace{-15pt}
 }
 
-\newcommand{\WorkExperience}[5]{
+\newcommand{\WorkExperience}[4]{
     \noindent
     \begin{tabular*}{\textwidth}{@{}l @{\extracolsep{\fill}} r}
-        \textbf{#1} & \textit{#3} \\
-        #2 & #4 \\
+        \textbf{#1}, #2 & \textit{#3} \\
     \end{tabular*}
     
-    \ifblank{#5}{}{
+    \ifblank{#4}{}{
     \begin{itemize}[noitemsep, topsep=0pt, leftmargin=1em]
-        #5
+        #4
     \end{itemize}}
 }
 
